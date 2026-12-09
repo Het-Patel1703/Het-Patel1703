@@ -1,22 +1,23 @@
 # Hi, I’m Het Patel
 
-I build **portfolio websites, robotics and hardware prototypes, and 3D CAD models**. I also share hands-on experiments and what I learn from them.
+I document what I build and what I learn from each iteration, from embedded systems and robotics to 3D CAD, websites, and desktop software.
 
-## Selected projects
+## Embedded systems and robotics
 
-| Project | What to explore |
-| --- | --- |
-| [ESP32 flight controller](https://github.com/Het-Patel1703/esp-fc) | A fork of ESP-FC with ESP32-S3 bring-up notes and an OceanLabz board profile. |
-| [ArduCopter board bring-up](https://github.com/Het-Patel1703/autopilot) | An OceanLabz ESP32-S3 hardware target and Mission Planner bring-up. |
-| [Jarvis Windows Assistant](https://github.com/Het-Patel1703/jarvis-windows-assistant) | A desktop voice assistant using OpenJarvis, Ollama, and ElevenLabs. |
-| [Haptic Gloves](https://github.com/PatelHet1100/haptic-gloves-v1) | A hardware experiment from my earlier GitHub account. |
-| [Optical Light Communication](https://github.com/PatelHet1100/optical-light-communication-system) | An experiment in sending data using light. |
+- [ESP32 flight controller](https://github.com/Het-Patel1703/esp-fc) — ESP-FC fork with ESP32-S3 bring-up notes and an OceanLabz board profile.
+- [ArduCopter board bring-up](https://github.com/Het-Patel1703/autopilot) — OceanLabz ESP32-S3 hardware target and Mission Planner bring-up.
+- [Haptic gloves](https://github.com/PatelHet1100/haptic-gloves-v1) — a wearable hardware experiment.
+- [Optical light communication](https://github.com/PatelHet1100/optical-light-communication-system) — an experiment in sending data using light.
 
-## Freelance work
+## 3D CAD and prototyping
 
-- **Websites** for portfolios and small businesses.
-- **Robotics and hardware** prototyping, component selection, and troubleshooting.
-- **3D CAD modeling** for prototype parts, enclosures, and assemblies.
-- **Student project support** with design reviews, prototype debugging, and technical mentoring.
+I model parts and assemblies for hardware projects, including a fixed-wing flight-controller prototype.
 
-If you have a project in mind, tell me what you’re building, the deliverables you need, and your timeline.
+## Software and web projects
+
+- [Jarvis Windows Assistant](https://github.com/Het-Patel1703/jarvis-windows-assistant) — a desktop voice assistant using OpenJarvis, Ollama, and ElevenLabs.
+- [Workshop system manager](https://github.com/PatelHet1100/offline-system-manager-for-workshop-) — an offline workshop management project.
+
+I also build portfolio websites and explore how to present technical projects clearly.
+
+[More repositories](https://github.com/Het-Patel1703?tab=repositories) · [Earlier builds](https://github.com/PatelHet1100?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/het-patel-6a83b443b/)
