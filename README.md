@@ -12,6 +12,14 @@ I built Jatayu for Robofest-Gujarat 6.0 to explore how a quadcopter can map colo
 
 `ArduPilot` `MAVLink` `Raspberry Pi` `OpenCV` `Python` `ESP32`
 
+## Latest engineering update
+
+**18 December 2026 · Jatayu’s first automatic hover tests**
+
+This week I published [Jatayu’s flight logs](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/tree/main/flight-data/logs) and [test videos](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/tree/main/flight-data/videos). The first automatic hover targeted 1 m but climbed to about 3 m because the flight controller underestimated altitude during takeoff. After I adjusted the altitude estimator, the next recorded automatic hover peaked at 1.74 m and settled near 1 m. That still left 74 cm of overshoot.
+
+[Compare logs 38–42 and the altitude estimates](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/blob/main/docs/flight-log-index.md)
+
 # Hi, I’m Het Patel
 
 I work on embedded systems and autonomous drones, from ESP32-S3 board bring-up to Python mission control. I document wiring, test results and what still needs verification.
