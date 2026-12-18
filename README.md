@@ -1,7 +1,3 @@
-# Hi, I’m Het Patel
-
-I build and document projects in embedded systems, robotics, hardware prototyping, 3D CAD and software, and I write down what I learn from each iteration.
-
 ## Featured project
 
 ### [Jatayu: GPS-denied autonomous landmine-mapping drone](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone)
@@ -11,6 +7,10 @@ I build and document projects in embedded systems, robotics, hardware prototypin
 An ArduPilot quadcopter with a Raspberry Pi 4 companion computer, built for Robofest-Gujarat 6.0. It flies without GPS using optical flow, runs zigzag mapping missions, shows its state on LEDs and starts from an offline voice command. The repository has the code, wiring, parameters, flight logs and flight-test videos.
 
 `ArduPilot` `MAVLink` `Raspberry Pi` `OpenCV` `Python` `ESP32`
+
+# Hi, I’m Het Patel
+
+I build and document projects in embedded systems, robotics, hardware prototyping, 3D CAD and software, and I write down what I learn from each iteration.
 
 ## Embedded systems and robotics
 
