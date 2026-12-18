@@ -4,13 +4,19 @@
 
 [![Jatayu drone](https://raw.githubusercontent.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/main/media/photos/jatayu-drone-side-view.jpg)](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone)
 
-An ArduPilot quadcopter with a Raspberry Pi 4 companion computer, built for Robofest-Gujarat 6.0. It flies without GPS using optical flow, runs zigzag mapping missions, shows its state on LEDs and starts from an offline voice command. The repository has the code, wiring, parameters, flight logs and flight-test videos.
+I built Jatayu for Robofest-Gujarat 6.0 to explore how a quadcopter can map coloured practice targets without GPS. A Raspberry Pi 4 sends mission commands to ArduPilot over MAVLink. Optical flow helps the aircraft estimate its motion.
+
+**Flight test 46** · On a 2 × 2 m zigzag, the flight controller estimated corner errors of about 10 cm and heading drift of about 2° over 78 seconds. Voice start has been tested offline.
+
+[Read the flight logs](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/blob/main/docs/flight-log-index.md) · [Watch test flights](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/tree/main/flight-data/videos) · [Review test status](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/blob/main/docs/status-and-roadmap.md)
 
 `ArduPilot` `MAVLink` `Raspberry Pi` `OpenCV` `Python` `ESP32`
 
 # Hi, I’m Het Patel
 
-I build and document projects in embedded systems, robotics, hardware prototyping, 3D CAD and software, and I write down what I learn from each iteration.
+I work on embedded systems and autonomous drones, from ESP32-S3 board bring-up to Python mission control. I document wiring, test results and what still needs verification.
+
+Interested in collaborating on optical-flow navigation or flight-controller testing? [Connect with me on LinkedIn](https://www.linkedin.com/in/het-patel-6a83b443b/).
 
 ## Embedded systems and robotics
 
