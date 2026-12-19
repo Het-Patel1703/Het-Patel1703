@@ -35,6 +35,8 @@ Interested in collaborating on optical-flow navigation or flight-controller test
 
 ## 3D CAD and prototyping
 
+[Axis 290 monocopter](https://github.com/Het-Patel1703/monocopter-axis-290) · Explore 13 part models, open the electronics bay and move the control vanes in an interactive Three.js assembly. Rev B is a mechanical fit study.
+
 I model parts and assemblies for hardware projects, including a fixed-wing flight-controller prototype.
 
 ## Software and web projects
