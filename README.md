@@ -14,11 +14,11 @@ I built Jatayu for Robofest-Gujarat 6.0 to explore how a quadcopter can map colo
 
 ## Latest engineering update
 
-**18 December 2026 · Jatayu’s first automatic hover tests**
+**23 December 2026 | Axis 290 monocopter design review**
 
-This week I published [Jatayu’s flight logs](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/tree/main/flight-data/logs) and [test videos](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/tree/main/flight-data/videos). The first automatic hover targeted 1 m but climbed to about 3 m because the flight controller underestimated altitude during takeoff. After I adjusted the altitude estimator, the next recorded automatic hover peaked at 1.74 m and settled near 1 m. That still left 74 cm of overshoot.
+On 19 December I published the [Rev B assembly viewer](https://github.com/Het-Patel1703/monocopter-axis-290#readme). It uses 13 part models. The [viewer code](https://github.com/Het-Patel1703/monocopter-axis-290/blob/502d48839fad220cf5dbb72b432b9ae6ed8e5bb2/axis.mjs#L48-L67) mounts four control vanes on separate pivots so you can move them together and inspect their positions relative to the frame. Open the electronics bay or switch to the exploded view to see how the parts fit.
 
-[Compare logs 38–42 and the altitude estimates](https://github.com/Het-Patel1703/jatayu-gps-denied-landmine-mapping-drone/blob/main/docs/flight-log-index.md)
+This is a CAD study. Vane motion illustrates the geometry only. Flight stability and structural strength remain unverified.
 
 # Hi, I’m Het Patel
 
